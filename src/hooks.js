@@ -2,7 +2,7 @@ import {useEffect} from 'react';
 import { useDispatch  , useSelector} from 'react-redux';
 import { addCourse } from './store/courserSlice.js'
 
- const api = `https://mocki.io/v1/be0822f2-200f-41ea-b333-aa465c3bb8e7`
+ const api = "https://mocki.io/v1/4817fde2-247c-4695-9a85-3913874ded08"
 
 const FetchCourseData = () => {
     const { courses }  = useSelector((state)=>state.courses)    
